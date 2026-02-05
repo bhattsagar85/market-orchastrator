@@ -1,0 +1,11 @@
+orchestrator:
+  container_name: market-orchestrator
+  build: ./market-orchestrator-service
+  ports:
+    - "8000:8000"
+  depends_on:
+    - screener-strategy
+    - fundamentals-ingestion
+  environment:
+    - SCREENER_BASE_URL=http://127.0.0.1:8001
+    - FUNDAMENTALS_BASE_URL=http://127.0.0.1:8002
