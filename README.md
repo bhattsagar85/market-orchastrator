@@ -16,12 +16,12 @@ From the repo root:
 python -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt
-python -m uvicorn backend.main:app --host 0.0.0.0 --port 8000 --reload
+python -m uvicorn backend.main:app --host 0.0.0.0 --port 8003 --reload
 ```
 
 The API will be available at:
 ```
-http://localhost:8000
+http://localhost:8003
 ```
 
 ## Start The UI
@@ -53,5 +53,5 @@ docker run -p 8002:8000 fundamentals-ingestion
 
 ## Quick Health Check
 Once all services are running:
-- Orchestrator health: `http://localhost:8000/health`
+- Orchestrator health: `http://localhost:8003/health`
 - UI: `http://localhost:3000`
